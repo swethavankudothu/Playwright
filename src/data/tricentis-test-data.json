@@ -1,0 +1,201 @@
+{
+  "vehicleTypes": {
+    "moped": {
+      "make": "BMW",
+      "model": "Moped",
+      "cylinderCapacity": "2000",
+      "enginePerformance": "150",
+      "dateOfManufacture": "09/26/2025",
+      "numberOfSeats": "3",
+      "fuel": "Petrol",
+      "listPrice": "30000",
+      "licensePlateNumber": "CAR123",
+      "annualMileage": "15000"
+    },
+    "motorcycle": {
+      "make": "BMW",
+      "model": "Motorcycle",
+      "cylinderCapacity": "1000",
+      "enginePerformance": "100",
+      "dateOfManufacture": "09/26/2025",
+      "numberOfSeats": "2",
+      "fuel": "Petrol",
+      "listPrice": "20000",
+      "licensePlateNumber": "MOTO123",
+      "annualMileage": "5000"
+    },
+    "truck": {
+      "make": "BMW",
+      "model": "Truck",
+      "cylinderCapacity": "3000",
+      "enginePerformance": "200",
+      "dateOfManufacture": "09/26/2025",
+      "numberOfSeats": "3",
+      "fuel": "Diesel",
+      "listPrice": "80000",
+      "licensePlateNumber": "TRUCK123",
+      "annualMileage": "25000"
+    }
+  },
+  "insurantData": {
+    "valid": {
+      "firstName": "SA",
+      "lastName": "Swetha",
+      "birthDate": "01/01/1997",
+      "gender": "female",
+      "country": "India",
+      "zipCode": "12345",
+      "occupation": "Employee"
+    },
+    "invalid": {
+      "firstName": "",
+      "lastName": "",
+      "birthDate": "",
+      "country": "",
+      "zipCode": "",
+      "occupation": ""
+    }
+  },
+  "productData": {
+    "standard": {
+      "startDate": "01/01/2026",
+      "insuranceSum": "3.000.000,00",
+      "meritRating": "Bonus 1",
+      "damageInsurance": "Full Coverage",
+      "optionalProducts": true,
+      "courtesyCar": "Yes"
+    },
+    "basic": {
+      "startDate": "01/01/2026",
+      "insuranceSum": "3.000.000,00",
+      "meritRating": "Malus 1",
+      "damageInsurance": "Partial Coverage",
+      "optionalProducts": false,
+      "courtesyCar": "No"
+    }
+  },
+  "quoteData": {
+    "valid": {
+      "email": "john.doe@example.com",
+      "phone": "1234567890",
+      "username": "johndoe",
+      "password": "Password123",
+      "confirmPassword": "Password123",
+      "comments": "Test quote request for Tricentis Vehicle Insurance"
+    },
+    "invalid": {
+      "email": "invalid-email",
+      "phone": "123",
+      "username": "",
+      "password": "123",
+      "confirmPassword": "456",
+      "comments": ""
+    }
+  },
+  "testScenarios": {
+    "smoke": {
+      "vehicleType": "car",
+      "insurantType": "valid",
+      "productType": "standard",
+      "quoteType": "valid"
+    },
+    "regression": {
+      "vehicleType": "motorcycle",
+      "insurantType": "valid",
+      "productType": "basic",
+      "quoteType": "valid"
+    },
+    "validation": {
+      "vehicleType": "truck",
+      "insurantType": "invalid",
+      "productType": "standard",
+      "quoteType": "invalid"
+    }
+  },
+  "sauceDemo": {
+    "credentials": {
+      "valid": {
+        "username": "standard_user",
+        "password": "secret_sauce"
+      },
+      "invalid": {
+        "username": "invalid_user",
+        "password": "invalid_password"
+      },
+      "locked": {
+        "username": "locked_out_user",
+        "password": "secret_sauce"
+      },
+      "problem": {
+        "username": "problem_user",
+        "password": "secret_sauce"
+      },
+      "performance": {
+        "username": "performance_glitch_user",
+        "password": "secret_sauce"
+      }
+    },
+    "products": {
+      "backpack": {
+        "name": "Sauce Labs Backpack",
+        "price": "$29.99",
+        "description": "carry.allTheThings() with the sleek, streamlined Sly Pack that melds uncompromising style with unequaled laptop and tablet protection."
+      },
+      "bikeLight": {
+        "name": "Sauce Labs Bike Light",
+        "price": "$9.99",
+        "description": "A red light isn't the desired state in testing but it sure helps when riding your bike at night. Water-resistant with 3 lighting modes, 1 AAA battery included."
+      },
+      "boltTShirt": {
+        "name": "Sauce Labs Bolt T-Shirt",
+        "price": "$15.99",
+        "description": "Get your testing superhero on with the Sauce Labs bolt T-shirt. From American Apparel, 100% ringspun combed cotton, heather gray with red bolt."
+      },
+      "fleeceJacket": {
+        "name": "Sauce Labs Fleece Jacket",
+        "price": "$49.99",
+        "description": "It's not every day that you come across a midweight quarter-zip fleece jacket capable of handling everything from a relaxing day outdoors to a busy day at the office."
+      },
+      "onesie": {
+        "name": "Sauce Labs Onesie",
+        "price": "$7.99",
+        "description": "Rib snap infant onesie for the junior automation engineer in development. Reinforced 3-snap bottom closure, two-needle hemmed sleeved and bottom won't unravel."
+      },
+      "redTShirt": {
+        "name": "Test.allTheThings() T-Shirt (Red)",
+        "price": "$15.99",
+        "description": "This classic Sauce Labs t-shirt is perfect to wear when cozying up to your keyboard to automate a few tests. Super-soft and comfy ringspun combed cotton."
+      }
+    },
+    "cart": {
+      "singleItem": {
+        "items": [
+          "Sauce Labs Backpack"
+        ],
+        "expectedCount": 1,
+        "totalPrice": "$29.99"
+      },
+      "multipleItems": {
+        "items": [
+          "Sauce Labs Backpack",
+          "Sauce Labs Bike Light",
+          "Sauce Labs Bolt T-Shirt"
+        ],
+        "expectedCount": 3,
+        "totalPrice": "$55.97"
+      },
+      "allItems": {
+        "items": [
+          "Sauce Labs Backpack",
+          "Sauce Labs Bike Light",
+          "Sauce Labs Bolt T-Shirt",
+          "Sauce Labs Fleece Jacket",
+          "Sauce Labs Onesie",
+          "Test.allTheThings() T-Shirt (Red)"
+        ],
+        "expectedCount": 6,
+        "totalPrice": "$129.94"
+      }
+    }
+  }
+}

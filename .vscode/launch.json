@@ -1,0 +1,265 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Cucumber Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--format",
+        "json:reports/cucumber-report.json",
+        "--format",
+        "html:reports/cucumber-report.html",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Single Scenario - Car",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--name",
+        "Complete Vehicle Insurance Quote - Car",
+        "--format",
+        "json:reports/cucumber-report.json",
+        "--format",
+        "html:reports/cucumber-report.html",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Single Scenario - Motorcycle",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--name",
+        "Complete Vehicle Insurance Quote - Motorcycle with Validation",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Smoke Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--tags",
+        "@smoke",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Regression Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--tags",
+        "@regression",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug Tricentis Tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--tags",
+        "@tricentis",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug with Headless Browser",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development",
+        "HEADLESS": "true"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug with Slow Motion",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development",
+        "SLOW_MO": "1000"
+      },
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "Debug with Reports",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/@cucumber/cucumber/bin/cucumber-js",
+      "args": [
+        "--config",
+        "cucumber.config.js",
+        "--require",
+        "src/support/world.js",
+        "--require",
+        "src/support/hooks.js",
+        "--require",
+        "src/step-definitions/tricentis-insurance.steps.js",
+        "--format",
+        "json:reports/cucumber-report.json",
+        "--format",
+        "html:reports/cucumber-report.html",
+        "--format",
+        "progress-bar",
+        "src/features/tricentis-insurance.feature"
+      ],
+      "console": "integratedTerminal",
+      "internalConsoleOptions": "neverOpen",
+      "skipFiles": [
+        "<node_internals>/**"
+      ],
+      "env": {
+        "NODE_ENV": "development"
+      },
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
