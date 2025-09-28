@@ -1,0 +1,30 @@
+{
+  "jsonFile": "reports/cucumber-report.json",
+  "output": "reports/cucumber-report.html",
+  "reportSuiteAsScenarios": true,
+  "launchReport": true,
+  "metadata": {
+    "App": "Playwright Cucumber Framework",
+    "Test Environment": "QA",
+    "Browser": "Chrome, Firefox, Safari",
+    "Platform": "Windows, Mac, Linux",
+    "Executed": "Local"
+  },
+  "customData": {
+    "title": "Run info",
+    "data": [
+      {
+        "label": "Project",
+        "value": "Playwright Cucumber Framework"
+      },
+      {
+        "label": "Release",
+        "value": "1.0.0"
+      },
+      {
+        "label": "Execution Start Time",
+        "value": new Date().toISOString()
+      }
+    ]
+  }
+}
